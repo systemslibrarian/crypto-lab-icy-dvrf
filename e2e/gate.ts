@@ -264,8 +264,8 @@ export async function expectNoHorizontalOverflow(page: Page, label: string): Pro
       // An absolutely positioned box is clipped by its CONTAINING BLOCK, not by
       // the nearest scroller, so skip ancestors that do not establish one.
       const pos = getComputedStyle(el).position
-      if (pos === "fixed") return false
-      let needPositioned = pos === "absolute"
+      if (pos === 'fixed') return false
+      let needPositioned = pos === 'absolute'
       let n = el.parentElement
       // Stop BEFORE <body>. When `body { overflow-x: hidden }` propagates to the
       // viewport, body itself answers "hidden" to this walk — so every element
@@ -277,12 +277,12 @@ export async function expectNoHorizontalOverflow(page: Page, label: string): Pro
         const style = getComputedStyle(n)
         if (needPositioned) {
           if (
-            style.position === "static" &&
-            style.transform === "none" &&
-            style.filter === "none" &&
-            style.perspective === "none" &&
-            !style.contain.includes("paint") &&
-            !style.contain.includes("layout")
+            style.position === 'static' &&
+            style.transform === 'none' &&
+            style.filter === 'none' &&
+            style.perspective === 'none' &&
+            !style.contain.includes('paint') &&
+            !style.contain.includes('layout')
           ) {
             n = n.parentElement
             continue
