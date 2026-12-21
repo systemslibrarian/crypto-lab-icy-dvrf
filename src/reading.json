@@ -1,0 +1,18 @@
+[
+  {
+    "label": "Icy-DVRF construction",
+    "citation": "Ahmet Ramazan Agirtas, Arda Bugra Ozer, Zulfukar Saygi, Oguz Yayla. Icy-DVRF: A Distributed Verifiable Random Function Based on FROST Signatures. IEEE Access 14, 2026, pp. 105882-105909.",
+    "doi": "10.1109/ACCESS.2026.3712805",
+    "catalogId": "CL3627",
+    "checkedUtc": "2026-12-21",
+    "note": "The published journal edition associated with report 2026/969. The lab documents its own ristretto255 instantiation separately."
+  },
+  {
+    "label": "Ristretto255 group and encoding",
+    "citation": "H. de Valence, J. Grigg, M. Hamburg, I. Lovecruft, G. Tankersley, F. Valsorda. The ristretto255 and decaf448 Groups. RFC 9496, RFC Editor, 2023.",
+    "doi": "10.17487/RFC9496",
+    "catalogId": "CL18998",
+    "checkedUtc": "2026-12-21",
+    "note": "Defining specification for the concrete prime-order group used by the lab."
+  }
+]

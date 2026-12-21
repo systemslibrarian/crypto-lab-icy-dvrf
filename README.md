@@ -156,3 +156,14 @@ Requires Node ≥ 22 (declared in `engines`).
 *Part of the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Icy-DVRF construction.** Ahmet Ramazan Agirtas, Arda Bugra Ozer, Zulfukar Saygi, Oguz Yayla. Icy-DVRF: A Distributed Verifiable Random Function Based on FROST Signatures. IEEE Access 14, 2026, pp. 105882-105909. [doi:10.1109/ACCESS.2026.3712805](https://doi.org/10.1109/ACCESS.2026.3712805). The published journal edition associated with report 2026/969. The lab documents its own ristretto255 instantiation separately.
+- **Ristretto255 group and encoding.** H. de Valence, J. Grigg, M. Hamburg, I. Lovecruft, G. Tankersley, F. Valsorda. The ristretto255 and decaf448 Groups. RFC 9496, RFC Editor, 2023. [doi:10.17487/RFC9496](https://doi.org/10.17487/RFC9496). Defining specification for the concrete prime-order group used by the lab.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

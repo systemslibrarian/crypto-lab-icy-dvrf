@@ -1,0 +1,48 @@
+{
+  "checkedUtc": "2026-12-21T11:35:30.045414+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": "CL3627",
+      "catalogRowAtCheck": 3885,
+      "doi": "10.1109/ACCESS.2026.3712805",
+      "crossrefDoi": "10.1109/access.2026.3712805",
+      "title": "Icy-DVRF: A Distributed Verifiable Random Function Based on FROST Signatures",
+      "authors": [
+        "Ahmet Ramazan Agirtas",
+        "Arda Bugra Ozer",
+        "Zulfukar Saygi",
+        "Oguz Yayla"
+      ],
+      "year": 2026,
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "venue": "IEEE Access",
+      "volume": "14",
+      "crossrefPages": "105882-105909",
+      "officialSource": "https://ieeexplore.ieee.org/document/11606360/",
+      "crossrefSource": "https://api.crossref.org/works/10.1109/ACCESS.2026.3712805",
+      "editionNote": "Catalog CL3627 identifies ePrint 2026/969 and records this journal DOI. The visible citation uses the IEEE Access 2026 edition, not the preprint’s page count; the implementation’s own instantiation and frozen transcripts remain unchanged. No PDF-byte-equivalence claim.",
+      "publisherLandingStatus": "IEEE landing unavailable via browser; publisher-deposited Crossref metadata verified."
+    },
+    {
+      "catalogId": "CL18998",
+      "catalogRowAtCheck": 44031,
+      "doi": "10.17487/RFC9496",
+      "crossrefDoi": "10.17487/rfc9496",
+      "title": "The ristretto255 and decaf448 Groups",
+      "authors": [
+        "H. de Valence",
+        "J. Grigg",
+        "M. Hamburg",
+        "I. Lovecruft",
+        "G. Tankersley",
+        "F. Valsorda"
+      ],
+      "year": 2023,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc9496",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC9496"
+    }
+  ]
+}
