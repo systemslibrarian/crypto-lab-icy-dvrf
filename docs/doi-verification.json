@@ -1,5 +1,5 @@
 {
-  "checkedUtc": "2026-12-21T11:35:30.045414+00:00",
+  "checkedUtc": "2026-12-22T04:15:29.149513+00:00",
   "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
   "records": [
     {
@@ -43,6 +43,112 @@
       "crossrefPages": null,
       "officialSource": "https://www.rfc-editor.org/info/rfc9496",
       "crossrefSource": "https://api.crossref.org/works/10.17487/RFC9496"
+    },
+    {
+      "doi": "10.1007/978-3-030-81652-0_2",
+      "title": "FROST: Flexible Round-Optimized Schnorr Threshold Signatures",
+      "authors": [
+        "Chelsea Komlo",
+        "Ian Goldberg"
+      ],
+      "editors": [],
+      "year": 2021,
+      "publisher": "Springer International Publishing",
+      "citation": "Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021.",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-030-81652-0_2",
+      "catalogId": "CL264",
+      "checkedUtc": "2026-12-22T04:15:29.144655+00:00",
+      "crossrefDoi": "10.1007/978-3-030-81652-0_2",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-030-81652-0_2",
+      "editionNote": "The catalog stores ePrint 2020/852 without a DOI. The DOI identifies the 2021 Springer publication of the same titled Komlo–Goldberg work at SAC 2020; preprint and proceedings byte equivalence is not asserted.",
+      "catalogRowAtCheck": 372,
+      "catalogIdentityStatus": "Catalog CL264 identifies ePrint 2020/852 without a DOI. Reading uses the published Komlo–Goldberg SAC 2020 chapter, published in 2021. Report/chapter byte equivalence is not asserted."
+    },
+    {
+      "doi": "10.1007/3-540-48071-4_7",
+      "title": "Wallet Databases with Observers",
+      "authors": [
+        "David Chaum",
+        "Torben Pryds Pedersen"
+      ],
+      "editors": [],
+      "year": 1993,
+      "publisher": "Springer Berlin Heidelberg",
+      "citation": "David Chaum, Torben Pryds Pedersen. Wallet Databases with Observers. CRYPTO ’92, LNCS 740, pp. 89–105, 1993.",
+      "officialSource": "https://link.springer.com/chapter/10.1007/3-540-48071-4_7",
+      "catalogId": "CL22473",
+      "checkedUtc": "2026-12-22T04:15:29.146963+00:00",
+      "crossrefDoi": "10.1007/3-540-48071-4_7",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/3-540-48071-4_7",
+      "primaryMetadataSource": "https://link.springer.com/chapter/10.1007/3-540-48071-4_7",
+      "editionNote": "CRYPTO 1992 proceedings published in 1993. Crossref omits the publication year; the year follows the publisher citation and copyright, not the 2001 archive date.",
+      "catalogRowAtCheck": 47937,
+      "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only; no new scientific review credit or PDF equivalence asserted."
+    },
+    {
+      "doi": "10.1145/359168.359176",
+      "title": "How to share a secret",
+      "authors": [
+        "Adi Shamir"
+      ],
+      "editors": [],
+      "year": 1979,
+      "publisher": "Association for Computing Machinery (ACM)",
+      "citation": "Adi Shamir. How to share a secret. Communications of the ACM 22(11), pp. 612–613, 1979.",
+      "officialSource": "https://dl.acm.org/doi/10.1145/359168.359176",
+      "catalogId": "CL3920",
+      "checkedUtc": "2026-12-22T04:15:29.149473+00:00",
+      "crossrefDoi": "10.1145/359168.359176",
+      "crossrefSource": "https://api.crossref.org/works/10.1145/359168.359176",
+      "catalogRowAtCheck": 4178,
+      "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only; no new scientific review credit or PDF equivalence asserted."
     }
-  ]
+  ],
+  "catalogSelection": {
+    "checkedUtc": "2026-12-22T04:15:29.149508+00:00",
+    "method": "Direct fit to the existing construction and secure implementation, preferring original publications and normative standards; venue and catalog review status considered. Bibliographic selection does not confer scientific review credit.",
+    "records": [
+      {
+        "doi": "10.1109/ACCESS.2026.3712805",
+        "catalogId": "CL3627",
+        "catalogRowAtCheck": 3885,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only; no new scientific review credit or PDF equivalence asserted.",
+        "selectionReason": "The published journal edition associated with report 2026/969. The lab documents its own ristretto255 instantiation separately."
+      },
+      {
+        "doi": "10.17487/RFC9496",
+        "catalogId": "CL18998",
+        "catalogRowAtCheck": 44031,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only; no new scientific review credit or PDF equivalence asserted.",
+        "selectionReason": "Defining specification for the concrete prime-order group used by the lab."
+      },
+      {
+        "doi": "10.1007/978-3-030-81652-0_2",
+        "catalogId": "CL264",
+        "catalogRowAtCheck": 372,
+        "catalogReviewStatusAtCheck": "Read",
+        "identityStatus": "Catalog CL264 identifies ePrint 2020/852 without a DOI. Reading uses the published Komlo–Goldberg SAC 2020 chapter, published in 2021. Report/chapter byte equivalence is not asserted.",
+        "selectionReason": "Original FROST source for the preprocessed nonce-commitment and two-round threshold protocol lineage. Icy-DVRF is a distinct VRF construction; the lab documents its own ristretto255 instantiation and does not claim FROST signing conformance."
+      },
+      {
+        "doi": "10.1007/3-540-48071-4_7",
+        "catalogId": "CL22473",
+        "catalogRowAtCheck": 47937,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only; no new scientific review credit or PDF equivalence asserted.",
+        "selectionReason": "Original Chaum–Pedersen equality-of-discrete-logarithms proof foundation for verifying partial evaluations. The lab separately specifies its Fiat–Shamir transcript, binding factors and aggregate equations."
+      },
+      {
+        "doi": "10.1145/359168.359176",
+        "catalogId": "CL3920",
+        "catalogRowAtCheck": 4178,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only; no new scientific review credit or PDF equivalence asserted.",
+        "selectionReason": "Original polynomial threshold-sharing construction underlying the teaching dealer and Lagrange-weighted combination. Sharing alone supplies neither the VRF proof nor distributed key generation; the browser dealer retains the secret."
+      }
+    ]
+  },
+  "enrichmentScope": "Original constructions, established proof foundations and normative component specifications for distributed VRF verification and legacy Bitcoin P2PKH interoperability. Bibliography only; no attack development, cryptanalytic curation or scientific acceptance changes."
 }

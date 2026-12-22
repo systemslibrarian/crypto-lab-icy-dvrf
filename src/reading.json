@@ -14,5 +14,29 @@
     "catalogId": "CL18998",
     "checkedUtc": "2026-12-21",
     "note": "Defining specification for the concrete prime-order group used by the lab."
+  },
+  {
+    "label": "The original FROST construction",
+    "citation": "Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021.",
+    "doi": "10.1007/978-3-030-81652-0_2",
+    "catalogId": "CL264",
+    "checkedUtc": "2026-12-22",
+    "note": "Original FROST source for the preprocessed nonce-commitment and two-round threshold protocol lineage. Icy-DVRF is a distinct VRF construction; the lab documents its own ristretto255 instantiation and does not claim FROST signing conformance."
+  },
+  {
+    "label": "Chaum–Pedersen proof foundation",
+    "citation": "David Chaum, Torben Pryds Pedersen. Wallet Databases with Observers. CRYPTO ’92, LNCS 740, pp. 89–105, 1993.",
+    "doi": "10.1007/3-540-48071-4_7",
+    "catalogId": "CL22473",
+    "checkedUtc": "2026-12-22",
+    "note": "Original Chaum–Pedersen equality-of-discrete-logarithms proof foundation for verifying partial evaluations. The lab separately specifies its Fiat–Shamir transcript, binding factors and aggregate equations."
+  },
+  {
+    "label": "Polynomial threshold sharing",
+    "citation": "Adi Shamir. How to share a secret. Communications of the ACM 22(11), pp. 612–613, 1979.",
+    "doi": "10.1145/359168.359176",
+    "catalogId": "CL3920",
+    "checkedUtc": "2026-12-22",
+    "note": "Original polynomial threshold-sharing construction underlying the teaching dealer and Lagrange-weighted combination. Sharing alone supplies neither the VRF proof nor distributed key generation; the browser dealer retains the secret."
   }
 ]
