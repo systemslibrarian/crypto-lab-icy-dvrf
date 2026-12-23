@@ -102,6 +102,63 @@
       "crossrefSource": "https://api.crossref.org/works/10.1145/359168.359176",
       "catalogRowAtCheck": 4178,
       "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only; no new scientific review credit or PDF equivalence asserted."
+    },
+    {
+      "doi": "10.1109/eurosp51992.2021.00017",
+      "title": "Fully Distributed Verifiable Random Functions and their Application to Decentralised Random Beacons",
+      "authors": [
+        "David Galindo",
+        "Jia Liu",
+        "Mihai Ordean",
+        "Jin-Mann Wong"
+      ],
+      "year": 2021,
+      "venue": "2021 IEEE European Symposium on Security and Privacy (EuroS&P)",
+      "pages": "88–102",
+      "catalogId": "EP2020-0096",
+      "citation": "David Galindo, Jia Liu, Mihai Ordean, Jin-Mann Wong. Fully Distributed Verifiable Random Functions and their Application to Decentralised Random Beacons. 2021 IEEE European Symposium on Security and Privacy (EuroS&P), pp. 88–102, 2021.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/eurosp51992.2021.00017",
+      "catalogIdentityStatus": "Title and first author match the Master Catalog row EP2020-0096. The catalog year 2020 is the ePrint year (2020/096); the EuroS&P 2021 paper is the published version and OpenAlex gives 2021. The note follows the OpenAlex abstract and the round ladder of Exhibit 3. Bibliographic identity only."
+    },
+    {
+      "doi": "10.1109/sp.2019.00050",
+      "title": "On the Security of Two-Round Multi-Signatures",
+      "authors": [
+        "Manu Drijvers",
+        "Kasra Edalatnejad",
+        "Bryan Ford",
+        "Eike Kiltz",
+        "Julian Loss",
+        "Gregory Neven",
+        "Igors Stepanovs"
+      ],
+      "year": 2019,
+      "venue": "2019 IEEE Symposium on Security and Privacy (SP)",
+      "pages": "1084–1101",
+      "catalogId": "EP2018-0417",
+      "citation": "Manu Drijvers, Kasra Edalatnejad, Bryan Ford, Eike Kiltz, Julian Loss, Gregory Neven, Igors Stepanovs. On the Security of Two-Round Multi-Signatures. 2019 IEEE Symposium on Security and Privacy (SP), pp. 1084–1101, 2019.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/sp.2019.00050",
+      "catalogIdentityStatus": "Title and first author match the Master Catalog row EP2018-0417. The catalog year 2018 is the ePrint year (2018/417); the IEEE S&P 2019 paper is the published version and OpenAlex gives 2019. The note follows the OpenAlex abstract and the binding factors of Exhibit 3. Bibliographic identity only."
+    },
+    {
+      "doi": "10.1145/3372297.3417236",
+      "title": "MuSig-DN: Schnorr Multi-Signatures with Verifiably Deterministic Nonces",
+      "authors": [
+        "Jonas Nick",
+        "Tim Ruffing",
+        "Yannick Seurin",
+        "Pieter Wuille"
+      ],
+      "year": 2020,
+      "venue": "Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+      "pages": "1717–1731",
+      "catalogId": "EP2020-1057",
+      "citation": "Jonas Nick, Tim Ruffing, Yannick Seurin, Pieter Wuille. MuSig-DN: Schnorr Multi-Signatures with Verifiably Deterministic Nonces. ACM CCS 2020, pp. 1717–1731, 2020.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/3372297.3417236",
+      "catalogIdentityStatus": "Title, year and first author match the Master Catalog row EP2020-1057 and OpenAlex. The note follows the OpenAlex abstract, which states the nonce-reuse key recovery, and the one-time nonce batches of Exhibit 2. Bibliographic identity only."
     }
   ],
   "catalogSelection": {
@@ -147,6 +204,24 @@
         "catalogReviewStatusAtCheck": "Reviewed",
         "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only; no new scientific review credit or PDF equivalence asserted.",
         "selectionReason": "Original polynomial threshold-sharing construction underlying the teaching dealer and Lagrange-weighted combination. Sharing alone supplies neither the VRF proof nor distributed key generation; the browser dealer retains the secret."
+      },
+      {
+        "doi": "10.1109/eurosp51992.2021.00017",
+        "catalogId": "EP2020-0096",
+        "identityStatus": "Title and first author matched to the Master Catalog and to OpenAlex on 2026-12-23; the catalog year is the ePrint year. Bibliographic identity only.",
+        "selectionReason": "The DVRF definitions and the DDH-DVRF and GLOW-DVRF constructions that the round ladder of Exhibit 3 compares."
+      },
+      {
+        "doi": "10.1109/sp.2019.00050",
+        "catalogId": "EP2018-0417",
+        "identityStatus": "Title and first author matched to the Master Catalog and to OpenAlex on 2026-12-23; the catalog year is the ePrint year. Bibliographic identity only.",
+        "selectionReason": "The attacks on two-round Schnorr multi-signature schemes, read beside the two online rounds and binding factors of Exhibit 3."
+      },
+      {
+        "doi": "10.1145/3372297.3417236",
+        "catalogId": "EP2020-1057",
+        "identityStatus": "Title and first author matched to the Master Catalog and to OpenAlex on 2026-12-23. Bibliographic identity only.",
+        "selectionReason": "The nonce-reuse key recovery in multi-party Schnorr signing behind the one-time spend rule of Exhibit 2."
       }
     ]
   },

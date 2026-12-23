@@ -1,0 +1,26 @@
+[
+  {
+    "id": "vrf-gate",
+    "title": "VRF Gate"
+  },
+  {
+    "id": "frost-threshold",
+    "title": "FROST Threshold"
+  },
+  {
+    "id": "shamir-gate",
+    "title": "Shamir Gate"
+  },
+  {
+    "id": "vss-gate",
+    "title": "VSS Gate"
+  },
+  {
+    "id": "dkg-gate",
+    "title": "DKG Gate"
+  },
+  {
+    "id": "beacon-lock",
+    "title": "Beacon Lock"
+  }
+]

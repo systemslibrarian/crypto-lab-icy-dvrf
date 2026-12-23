@@ -8,6 +8,14 @@
     "note": "The published journal edition associated with report 2026/969. The lab documents its own ristretto255 instantiation separately."
   },
   {
+    "label": "Distributed VRFs, DDH-DVRF and GLOW-DVRF",
+    "citation": "David Galindo, Jia Liu, Mihai Ordean, Jin-Mann Wong. Fully Distributed Verifiable Random Functions and their Application to Decentralised Random Beacons. 2021 IEEE European Symposium on Security and Privacy (EuroS&P), pp. 88–102, 2021.",
+    "doi": "10.1109/eurosp51992.2021.00017",
+    "catalogId": "EP2020-0096",
+    "checkedUtc": "2026-12-23",
+    "note": "Defines distributed VRFs and decentralised random beacons with their robustness and pseudorandomness properties, and introduces DDH-DVRF and GLOW-DVRF, the two one-round designs on the round ladder of Exhibit 3."
+  },
+  {
     "label": "Ristretto255 group and encoding",
     "citation": "H. de Valence, J. Grigg, M. Hamburg, I. Lovecruft, G. Tankersley, F. Valsorda. The ristretto255 and decaf448 Groups. RFC 9496, RFC Editor, 2023.",
     "doi": "10.17487/RFC9496",
@@ -22,6 +30,22 @@
     "catalogId": "CL264",
     "checkedUtc": "2026-12-22",
     "note": "Original FROST source for the preprocessed nonce-commitment and two-round threshold protocol lineage. Icy-DVRF is a distinct VRF construction; the lab documents its own ristretto255 instantiation and does not claim FROST signing conformance."
+  },
+  {
+    "label": "Attacks on two-round Schnorr multi-signatures",
+    "citation": "Manu Drijvers, Kasra Edalatnejad, Bryan Ford, Eike Kiltz, Julian Loss, Gregory Neven, Igors Stepanovs. On the Security of Two-Round Multi-Signatures. 2019 IEEE Symposium on Security and Privacy (SP), pp. 1084–1101, 2019.",
+    "doi": "10.1109/sp.2019.00050",
+    "catalogId": "EP2018-0417",
+    "checkedUtc": "2026-12-23",
+    "note": "Gives practical sub-exponential attacks on the two-round Schnorr-based multi-signature schemes then proposed (BCJ, MWLD, CoSi, MuSig) and points out flaws in their published security proofs. Read it beside the two online rounds of Exhibit 3, where each binding factor ties a party's preprocessed nonces to this message, this roster and every published commitment."
+  },
+  {
+    "label": "Nonce reuse in multi-party Schnorr signing",
+    "citation": "Jonas Nick, Tim Ruffing, Yannick Seurin, Pieter Wuille. MuSig-DN: Schnorr Multi-Signatures with Verifiably Deterministic Nonces. ACM CCS 2020, pp. 1717–1731, 2020.",
+    "doi": "10.1145/3372297.3417236",
+    "catalogId": "EP2020-1057",
+    "checkedUtc": "2026-12-23",
+    "note": "Explains why a signer tricked into producing two different partial signatures with the same nonce reveals its secret key, which rules out RFC 6979-style deterministic nonces in multi-party Schnorr signing. The responses zᵢ = kᵢ + c·xᵢ of Exhibit 3 are answers of this kind, which is why Exhibit 2 never lets a preprocessed nonce pair be spent twice."
   },
   {
     "label": "Chaum–Pedersen proof foundation",

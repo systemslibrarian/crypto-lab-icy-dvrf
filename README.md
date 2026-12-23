@@ -122,13 +122,6 @@ npm run test:a11y  # Playwright: axe WCAG 2.1 A/AA gate (both themes) + UI regre
 
 Requires Node ≥ 22 (declared in `engines`).
 
-## Related Demos
-
-- [crypto-lab-vrf-gate](https://systemslibrarian.github.io/crypto-lab-vrf-gate/) — the single-party VRF this page distributes
-- [crypto-lab-frost-threshold](https://systemslibrarian.github.io/crypto-lab-frost-threshold/) — FROST threshold *signing*, where the preprocessing trick comes from
-- [crypto-lab-shamir-gate](https://systemslibrarian.github.io/crypto-lab-shamir-gate/) — Shamir secret sharing on its own
-- [crypto-lab-vss-gate](https://systemslibrarian.github.io/crypto-lab-vss-gate/) — verifiable sharing, the road toward the DKG this demo leaves out
-
 ## Build & Verify
 
 - **Unit tests** (Vitest, colocated in `src/`): Shamir round-trips and Lagrange identities, DLEQ
@@ -161,12 +154,30 @@ Requires Node ≥ 22 (declared in `engines`).
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
 - **Icy-DVRF construction.** Ahmet Ramazan Agirtas, Arda Bugra Ozer, Zulfukar Saygi, Oguz Yayla. Icy-DVRF: A Distributed Verifiable Random Function Based on FROST Signatures. IEEE Access 14, 2026, pp. 105882-105909. [doi:10.1109/ACCESS.2026.3712805](https://doi.org/10.1109/ACCESS.2026.3712805). The published journal edition associated with report 2026/969. The lab documents its own ristretto255 instantiation separately.
+- **Distributed VRFs, DDH-DVRF and GLOW-DVRF.** David Galindo, Jia Liu, Mihai Ordean, Jin-Mann Wong. Fully Distributed Verifiable Random Functions and their Application to Decentralised Random Beacons. 2021 IEEE European Symposium on Security and Privacy (EuroS&P), pp. 88–102, 2021. [doi:10.1109/eurosp51992.2021.00017](https://doi.org/10.1109/eurosp51992.2021.00017). Defines distributed VRFs and decentralised random beacons with their robustness and pseudorandomness properties, and introduces DDH-DVRF and GLOW-DVRF, the two one-round designs on the round ladder of Exhibit 3.
 - **Ristretto255 group and encoding.** H. de Valence, J. Grigg, M. Hamburg, I. Lovecruft, G. Tankersley, F. Valsorda. The ristretto255 and decaf448 Groups. RFC 9496, RFC Editor, 2023. [doi:10.17487/RFC9496](https://doi.org/10.17487/RFC9496). Defining specification for the concrete prime-order group used by the lab.
 - **The original FROST construction.** Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021. [doi:10.1007/978-3-030-81652-0_2](https://doi.org/10.1007/978-3-030-81652-0_2). Original FROST source for the preprocessed nonce-commitment and two-round threshold protocol lineage. Icy-DVRF is a distinct VRF construction; the lab documents its own ristretto255 instantiation and does not claim FROST signing conformance.
+- **Attacks on two-round Schnorr multi-signatures.** Manu Drijvers, Kasra Edalatnejad, Bryan Ford, Eike Kiltz, Julian Loss, Gregory Neven, Igors Stepanovs. On the Security of Two-Round Multi-Signatures. 2019 IEEE Symposium on Security and Privacy (SP), pp. 1084–1101, 2019. [doi:10.1109/sp.2019.00050](https://doi.org/10.1109/sp.2019.00050). Gives practical sub-exponential attacks on the two-round Schnorr-based multi-signature schemes then proposed (BCJ, MWLD, CoSi, MuSig) and points out flaws in their published security proofs. Read it beside the two online rounds of Exhibit 3, where each binding factor ties a party's preprocessed nonces to this message, this roster and every published commitment.
+- **Nonce reuse in multi-party Schnorr signing.** Jonas Nick, Tim Ruffing, Yannick Seurin, Pieter Wuille. MuSig-DN: Schnorr Multi-Signatures with Verifiably Deterministic Nonces. ACM CCS 2020, pp. 1717–1731, 2020. [doi:10.1145/3372297.3417236](https://doi.org/10.1145/3372297.3417236). Explains why a signer tricked into producing two different partial signatures with the same nonce reveals its secret key, which rules out RFC 6979-style deterministic nonces in multi-party Schnorr signing. The responses zᵢ = kᵢ + c·xᵢ of Exhibit 3 are answers of this kind, which is why Exhibit 2 never lets a preprocessed nonce pair be spent twice.
 - **Chaum–Pedersen proof foundation.** David Chaum, Torben Pryds Pedersen. Wallet Databases with Observers. CRYPTO ’92, LNCS 740, pp. 89–105, 1993. [doi:10.1007/3-540-48071-4_7](https://doi.org/10.1007/3-540-48071-4_7). Original Chaum–Pedersen equality-of-discrete-logarithms proof foundation for verifying partial evaluations. The lab separately specifies its Fiat–Shamir transcript, binding factors and aggregate equations.
 - **Polynomial threshold sharing.** Adi Shamir. How to share a secret. Communications of the ACM 22(11), pp. 612–613, 1979. [doi:10.1145/359168.359176](https://doi.org/10.1145/359168.359176). Original polynomial threshold-sharing construction underlying the teaching dealer and Lagrange-weighted combination. Sharing alone supplies neither the VRF proof nor distributed key generation; the browser dealer retains the secret.
 
 <!-- END GENERATED FURTHER READING -->
 
 The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [VRF Gate](https://systemslibrarian.github.io/crypto-lab-vrf-gate/)
+- [FROST Threshold](https://systemslibrarian.github.io/crypto-lab-frost-threshold/)
+- [Shamir Gate](https://systemslibrarian.github.io/crypto-lab-shamir-gate/)
+- [VSS Gate](https://systemslibrarian.github.io/crypto-lab-vss-gate/)
+- [DKG Gate](https://systemslibrarian.github.io/crypto-lab-dkg-gate/)
+- [Beacon Lock](https://systemslibrarian.github.io/crypto-lab-beacon-lock/)
+
+<!-- END GENERATED RELATED DEMOS -->
