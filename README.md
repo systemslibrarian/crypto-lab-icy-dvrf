@@ -144,12 +144,6 @@ Requires Node ≥ 22 (declared in `engines`).
   A/AA violations in both themes** against the production build; the Pages deploy is blocked if it
   fails.
 
----
-
-*Part of the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
-
-*"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
-
 ## Further reading
 
 <!-- BEGIN GENERATED FURTHER READING -->
@@ -181,3 +175,9 @@ The page and this list share `src/reading.json`. Run `npm run reading:write` in 
 - [Beacon Lock](https://systemslibrarian.github.io/crypto-lab-beacon-lock/)
 
 <!-- END GENERATED RELATED DEMOS -->
+
+---
+
+*Part of the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
+
+*"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*

@@ -14,6 +14,7 @@ import {
 } from './dvrf/protocol.ts'
 import { EnvelopeError, PROOF_BYTES, serializeEnvelope, verifyEnvelope } from './dvrf/envelope.ts'
 import { chip, escapeHtml, pointHex, scalarHex, short, staleChipHtml } from './ui/format.ts'
+import { mountExhibitStrip } from './ui/exhibitStrip.ts'
 
 // ---------------------------------------------------------------------------
 // State
@@ -885,3 +886,6 @@ wbVerifyBtn.addEventListener('click', runWorkbench)
 
 honestRerunBtn.dataset.armed = 'no'
 syncThresholdRange()
+
+// Mark the strip link of the exhibit being read.
+mountExhibitStrip()

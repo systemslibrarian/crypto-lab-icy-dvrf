@@ -212,7 +212,17 @@
           </details>
         </section>
 
-        <section class="panel" aria-labelledby="setup-h">
+        <nav class="exhibit-strip" aria-label="Exhibits">
+          <ol role="list">
+            <li><a class="exhibit-strip-item" href="#exhibit-1"><span class="exhibit-strip-num" aria-hidden="true">01</span> Key ceremony</a></li>
+            <li><a class="exhibit-strip-item" href="#exhibit-2"><span class="exhibit-strip-num" aria-hidden="true">02</span> Offline preprocessing</a></li>
+            <li><a class="exhibit-strip-item" href="#exhibit-3"><span class="exhibit-strip-num" aria-hidden="true">03</span> Two online rounds</a></li>
+            <li><a class="exhibit-strip-item" href="#exhibit-4"><span class="exhibit-strip-num" aria-hidden="true">04</span> Public verification</a></li>
+            <li><a class="exhibit-strip-item" href="#exhibit-5"><span class="exhibit-strip-num" aria-hidden="true">05</span> Break it yourself</a></li>
+          </ol>
+        </nav>
+
+        <section class="panel" id="exhibit-1" aria-labelledby="setup-h">
           <h2 id="setup-h"><span class="exhibit-no">Exhibit 1</span> Key ceremony — one secret, n shares</h2>
           <p>
             A dealer splits a fresh secret key <code>sk</code> into <em>n</em> Shamir shares with threshold
@@ -221,7 +231,7 @@
           </p>
           <p class="scope-note">
             <span aria-hidden="true">⚠</span> Demo simplification: the browser retains the dealer’s full secret until the ceremony is replaced or the page resets. The dealer can independently compute the output for the comparison in Exhibit 4. Real deployments run a <em>distributed key generation</em> ceremony so no one ever does —
-            DKG internals are out of scope here (see the VSS demo linked in the footer).
+            DKG internals are out of scope here (see the VSS demo under Related demos).
           </p>
           <div class="controls">
             <label for="n-input">Parties n</label>
@@ -236,7 +246,7 @@
           <div id="setup-out" class="result" role="status" aria-live="polite"></div>
         </section>
 
-        <section class="panel" aria-labelledby="pre-h">
+        <section class="panel" id="exhibit-2" aria-labelledby="pre-h">
           <h2 id="pre-h"><span class="exhibit-no">Exhibit 2</span> Offline preprocessing — commit before the question exists</h2>
           <p>
             Each party samples one-time nonces (d<sub>i</sub>, e<sub>i</sub>) and publishes only the
@@ -250,7 +260,7 @@
           <div id="pre-out" class="result" role="status" aria-live="polite"></div>
         </section>
 
-        <section class="panel" aria-labelledby="eval-h">
+        <section class="panel" id="exhibit-3" aria-labelledby="eval-h">
           <h2 id="eval-h"><span class="exhibit-no">Exhibit 3</span> Two online rounds — step the protocol</h2>
           <p>
             Pick a message and a set of participants, then step through the evaluation — every value you
@@ -312,7 +322,7 @@
           <div id="eval-out" class="result" role="status" aria-live="polite"></div>
         </section>
 
-        <section class="panel" aria-labelledby="verify-h">
+        <section class="panel" id="exhibit-4" aria-labelledby="verify-h">
           <h2 id="verify-h"><span class="exhibit-no">Exhibit 4</span> Anyone can check it — and the proof never grows</h2>
           <p>
             The aggregated proof is four values — <code>(Γ, R<sub>B</sub>, R<sub>P</sub>, z)</code>,
@@ -349,7 +359,7 @@
           <div id="wb-out" class="result" role="status" aria-live="polite"></div>
         </section>
 
-        <section class="panel" aria-labelledby="break-h">
+        <section class="panel" id="exhibit-5" aria-labelledby="break-h">
           <h2 id="break-h"><span class="exhibit-no">Exhibit 5</span> Break it yourself — cheat, and get caught by the math</h2>
           <p>
             Make a party misbehave, run the evaluation again, and watch the real verifier react. Four
@@ -450,13 +460,6 @@
 <!-- END GENERATED RELATED DEMOS -->
 
 <footer class="scripture-footer">
-        <p>
-          Related demos:
-          <a href="https://systemslibrarian.github.io/crypto-lab-vrf-gate/">crypto-lab-vrf-gate</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-frost-threshold/">crypto-lab-frost-threshold</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-shamir-gate/">crypto-lab-shamir-gate</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-vss-gate/">crypto-lab-vss-gate</a>
-        </p>
         <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
       </footer>
     </div>
