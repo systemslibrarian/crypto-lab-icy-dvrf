@@ -46,7 +46,7 @@ constant-time.
    the threshold β byte-for-byte against the dealer's direct sk·P evaluation; a subset swap shows two
    committees producing the identical output; an **export** produces a canonical JSON proof envelope;
    and a **verifier workbench** — sharing no state with the other exhibits — strictly parses any
-   pasted envelope (exact fields, canonical encodings) before running the equations, so "anyone can
+   pasted envelope (exact fields, canonical encodings, a group key other than the identity) before running the equations, so "anyone can
    check it" is demonstrated, not asserted.
 5. **Break it yourself** — script a cast: corrupt a partial (fails the DLEQ *input* equation), swap a
    nonce after seeing the message (fails the *key* equation — the substitution can be attempted, it

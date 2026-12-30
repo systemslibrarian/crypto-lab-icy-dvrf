@@ -346,7 +346,7 @@
           <p>
             "Anyone can check it" should be literal, so this verifier shares no state with the exhibits
             above: it strictly parses a pasted envelope (exact fields, exact lengths, canonical
-            ristretto255 encodings, canonical scalar) and only then runs the two equations. Paste the
+            ristretto255 encodings, a group key other than the identity, canonical scalar) and only then runs the two equations. Paste the
             export from above, an envelope from another tab or machine — or tamper with one character
             and watch it fail with the field named.
           </p>

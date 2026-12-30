@@ -1,6 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest'
 import { EnvelopeError, parseEnvelope, serializeEnvelope, verifyEnvelope } from './envelope.ts'
-import { type KeyCeremony, type Transcript, dealerKeygen, preprocess, runEvaluation } from './protocol.ts'
+import { type KeyCeremony, type Transcript, betaHex, dealerKeygen, outputBeta, preprocess, runEvaluation } from './protocol.ts'
+import { Point } from './group.ts'
 import { seededRng } from './testutil.ts'
 
 let ceremony: KeyCeremony
@@ -86,5 +87,28 @@ describe('proof envelope — canonical export/import', () => {
     }
     expect(() => parseEnvelope('not json')).toThrow(EnvelopeError)
     expect(() => parseEnvelope('[1,2]')).toThrow(EnvelopeError)
+  })
+
+  it('rejects the identity as group key, which would make every message verify with one β', () => {
+    const zero = '0'.repeat(64)
+    for (const message of ['envelope test', 'a different message']) {
+      // Under PK = 0 this all-identity proof satisfies both equations and β = H(0) for any message.
+      const forged = JSON.stringify({
+        ...JSON.parse(envelope),
+        groupPk: zero,
+        message,
+        beta: betaHex(outputBeta(Point.ZERO)),
+        gamma: zero,
+        rB: zero,
+        rP: zero,
+        z: zero,
+      })
+      expect(() => verifyEnvelope(forged), message).toThrow(EnvelopeError)
+      try {
+        parseEnvelope(forged)
+      } catch (e) {
+        expect((e as EnvelopeError).field).toBe('groupPk')
+      }
+    }
   })
 })

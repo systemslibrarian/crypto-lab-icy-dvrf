@@ -7,7 +7,8 @@
  *
  * Parsing is strict and fail-closed: exact field set, exact lengths,
  * canonical ristretto255 point encodings (non-canonical bytes are rejected by
- * the RFC 9496 decoder), and a canonical scalar (z < L). Every rejection
+ * the RFC 9496 decoder), a group key other than the identity, and a canonical
+ * scalar (z < L). Every rejection
  * names the offending field so a tampered envelope fails intelligibly.
  */
 import { ORDER, Point, type GroupElement, bytesToHex, hexToBytes, utf8ToBytes } from './group.ts'
@@ -96,6 +97,10 @@ export function parseEnvelope(text: string): ParsedEnvelope {
   if (obj.message.length > 1024) throw new EnvelopeError('message', 'exceeds 1024 characters')
 
   const groupPk = requirePoint('groupPk', obj.groupPk)
+  // The identity is a canonical encoding, but it is no key: with PK = 0 the key equation holds for
+  // every response, and the only Γ the input equation accepts is the identity, so every message
+  // would "verify" with the same β = H(0). A dealer key is never zero, so no honest export has it.
+  if (groupPk.is0()) throw new EnvelopeError('groupPk', 'is the identity element, which is not a valid group key')
   const beta = hexToBytes(requireHex('beta', obj.beta, 128))
   const gamma = requirePoint('gamma', obj.gamma)
   const rB = requirePoint('rB', obj.rB)

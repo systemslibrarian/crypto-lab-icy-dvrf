@@ -90,8 +90,9 @@ Canonical JSON, exact field set, defined in [`src/dvrf/envelope.ts`](../src/dvrf
 ```
 
 Parsing is strict and fail-closed: unknown/missing/extra fields, wrong lengths, non-lowercase hex,
-non-canonical point encodings, and out-of-range scalars are all rejected with the field named,
-before any curve math runs. Serialized proof size: **128 bytes** (three points + one scalar),
+non-canonical point encodings, an identity group key, and out-of-range scalars are all rejected
+with the field named, before any curve math runs. The identity is rejected because under PK = 0
+an all-identity proof satisfies both equations for every message, with the same β = H(0). Serialized proof size: **128 bytes** (three points + one scalar),
 independent of t and n.
 
 ## Abort and retry semantics
